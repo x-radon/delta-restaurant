@@ -36,8 +36,15 @@
 
     <link rel="icon" href="../favicon.ico" sizes="32x32" />
     <link href="../css/fonts.css" rel="stylesheet" />
-    <link rel="stylesheet" href="../css/libs/fancybox.css" />
-    <link rel="stylesheet" type="text/css" />
+    <link
+      rel="preload"
+      as="style"
+      href="../css/libs/fancybox.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
     <link rel="stylesheet" href="../css/style.css" />
   </head>
   <body>

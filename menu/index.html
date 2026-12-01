@@ -12,7 +12,6 @@
       content="Меню ресторана «Дельта»: закуски, горячие блюда, десерты и напитки с ценами. Удобные фильтры по категориям и сортировка по цене — выберите блюдо за минуту."
     />
     <title>Меню — Ресторан «Дельта»</title>
-    <link rel="preconnect" crossorigin href="https://x-radon.github.io" />
     <link
       rel="preload"
       as="font"
@@ -29,7 +28,15 @@
     />
 
     <link rel="icon" href="../favicon.ico" sizes="32x32" />
-    <link rel="stylesheet" href="../css/libs/fancybox.css" />
+    <link
+      rel="preload"
+      as="style"
+      href="../css/libs/fancybox.css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
     <link rel="stylesheet" href="../css/style.css" />
 
     <script>

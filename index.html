@@ -13,7 +13,6 @@
     />
 
     <title>Главная — Ресторан «Дельта»</title>
-    <link rel="preconnect" crossorigin href="https://x-radon.github.io" />
     <link
       rel="preload"
       as="image"
@@ -45,15 +44,22 @@
 
     <link rel="icon" href="favicon.ico" sizes="32x32" />
     <link
-      rel="stylesheet"
+      rel="preload"
+      as="style"
       href="css/libs/fancybox.css"
-      type="text/css"
-      media="screen"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
     />
     <link
-      rel="stylesheet"
+      rel="preload"
+      as="style"
       href="css/libs/swiper-bundle.min.css"
-      type="text/css"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
